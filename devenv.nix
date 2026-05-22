@@ -5,12 +5,9 @@
   ...
 }:
 {
-  languages.javascript = {
-    enable = true;
-    pnpm = {
-      enable = true;
-      install.enable = true;
-    };
-    typescript.enable = true;
-  };
+  languages.javascript.enable = true;
+  languages.typescript.enable = true;
+
+  # Serve the static site locally for development/preview.
+  scripts.serve.exec = "pnpm dlx serve -l 8000 .";
 }
